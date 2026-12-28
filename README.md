@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Flask-3.1-000000?logo=flask&logoColor=white">
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black">
   <img src="https://img.shields.io/badge/ESP32-RS485-E7352C?logo=espressif&logoColor=white">
-  <img src="https://img.shields.io/badge/status-archived-lightgrey">
+  <img src="https://img.shields.io/badge/sensor-deployed-brightgreen">
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 A sensor node built, deployed and left running in a working chilli field: a 7-in-1 soil probe and DHT11 on an ESP32, powered entirely by a 10 W solar panel, streaming nutrient and climate readings to the cloud. Three models turn those readings into decisions, served through a Flask API and a React frontend.
 
-> **Archived** — built 2024–25 at Pune Institute of Computer Technology. Hardware decommissioned; documented here rather than maintained. The system itself was never published; the team's [survey paper](report/Precision_Agriculture_Survey_Paper.pdf) is a separate review of precision-agriculture techniques.
+> Built 2024–25 at Pune Institute of Computer Technology. The sensor node is still deployed. This repository documents the project and is not actively maintained. The system itself was never published; the team's [survey paper](report/Precision_Agriculture_Survey_Paper.pdf) is a separate review of precision-agriculture techniques.
 
 ## Results
 
@@ -100,7 +100,7 @@ cd backend && pip install -r requirements.txt && python app.py   # :5001
 cd frontend && npm install && npm run start-react                 # :3000
 ```
 
-Disease detection needs `disease_model.pth` (343 MB) in `models/` — see **[docs/DATA.md](docs/DATA.md)**. Live sensor features are inactive: the hardware is decommissioned and the ThingSpeak channel retired.
+Disease detection needs `disease_model.pth` (343 MB) in `models/` — see **[docs/DATA.md](docs/DATA.md)**. Live sensor features are inactive because the ThingSpeak channel is retired.
 
 ## Documentation
 
