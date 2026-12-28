@@ -98,7 +98,7 @@ soil condition.
 
 ## Firmware
 
-The Arduino sketch is not committed to this repository — it contains Wi-Fi credentials and a ThingSpeak write key, and the deployment it targets no longer exists.
+The Arduino sketch is not committed to this repository — it contains Wi-Fi credentials and a ThingSpeak write key.
 
 **[View the firmware source →](https://docs.google.com/document/d/1QhVWsExaii1ppKIEPD_oWN_gtc14UCqahXl2J7_BAZU/edit)**
 

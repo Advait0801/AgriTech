@@ -58,4 +58,4 @@ src/
 
 ## Note
 
-The backend and sensor hardware are retired, so prediction pages will not return results unless a local Flask server is running — see [backend](../backend/). The visualisation page ships its own recorded data and works standalone.
+The backend is retired, so prediction pages will not return results unless a local Flask server is running — see [backend](../backend/). The visualisation page ships its own recorded data and works standalone.
